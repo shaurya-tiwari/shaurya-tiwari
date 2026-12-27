@@ -1,7 +1,7 @@
 [
   {
     "type": "night",
-    "fileName": "profile-3d-contrib/profile-orange-dark.svg",
+    "fileName": "profile-orange-dark.svg",
     "backgroundColor": "#0d1117",
     "foregroundColor": "#e5e5e5",
     "strongColor": "#FB9C28",
@@ -18,7 +18,7 @@
   },
   {
     "type": "normal",
-    "fileName": "profile-3d-contrib/profile-orange-light.svg",
+    "fileName": "profile-orange-light.svg",
     "backgroundColor": "#ffffff",
     "foregroundColor": "#1f1f1f",
     "strongColor": "#d97706",
