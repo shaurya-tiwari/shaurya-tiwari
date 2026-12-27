@@ -1,9 +1,9 @@
 <p align="center">
   <img src="image.png" alt="Shaurya Tiwari — AI & Machine Learning, GenAI & Full-Stack Engineer" width="100%" />
 </p>
-
-<h1 align="center">Shaurya Tiwari</h1>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&weight=400&size=68&duration=3200&pause=1200&color=FB9C28&center=true&vCenter=true&width=700&height=110&lines=Shaurya+Tiwari" alt="Shaurya Tiwari — AI & Machine Learning, GenAI & Full-Stack Engineer" />
+</p>
 <p align="center">
   <strong>AI &amp; Machine Learning · GenAI · Full-Stack Engineer</strong><br />
   Noida, Delhi NCR, India
