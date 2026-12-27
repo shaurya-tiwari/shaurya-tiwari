@@ -67,7 +67,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaurya-tiwari&bg_color=0d1117&color=e5e5e5&line=FB9C28&point=FB9C28&area=true&area_color=FB9C28&hide_border=true" width="100%" alt="Shaurya Tiwari GitHub Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-orange-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-orange-light.svg" />
+    <img alt="Shaurya Tiwari 3D isometric contribution graph" src="./profile-3d-contrib/profile-orange-dark.svg" width="100%" />
+  </picture>
 </p>
 
 ---
